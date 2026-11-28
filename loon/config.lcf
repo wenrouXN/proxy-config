@@ -142,6 +142,10 @@
 #     「自建手动场景」，与 WARP手动场景同构（default/cellular 均指自建手动
 #     策略、连 HOMEair 塌缩 DIRECT）；MSM 侧自建节点已并入各含 WARP节点 的
 #     策略组、紧随其后，两边地位对齐
+# 35. Sub-Store 迁移（Smith 定，2026-11-29）：Sub-Store 本体已从家里 fnOS
+#     迁到甲骨文 VPS，[Remote Proxy] 的 SubStore 订阅地址改为公网直拉
+#     （ss.lovc.eu.cc:8443，走 Cloudflare 橙云、仅放行国内 IP），不再经
+#     局域网/Tailscale 回家拉；fnOS 老实例留作兜底（原地址不变）
 #
 # Loon 进阶配置 - 此配置文件自动选择网络时延最低的代理节点，无需人工干预，所有过程完全自动化。当连接到配备透明代理的路由器时，Loon 将使用“直连”策略，此时所有流量直接通过你的路由器；在其他网络环境中，Loon 将使用自身的“自动分流”模式访问这些网站，从而避免在已使用透明代理路由器时出现双重代理。
 # Date: 2025-11-08 00:21:37
@@ -176,7 +180,7 @@ include-tun=192.168.1.0/24, 100.64.0.0/10
 Tailscale=tailscale, hostname=loon-iphone
 
 [Remote Proxy]
-SubStore = http://192.168.1.3:3005/cD7wiTGitLyoBdEguAnFWmqCpHKwhLQh4opXfFhFCEpmY9K7YnPgFu9e2iiUoty2/download/collection/loon?target=Loon, parser-enabled=true, enabled=true
+SubStore = https://ss.lovc.eu.cc:8443/cD7wiTGitLyoBdEguAnFWmqCpHKwhLQh4opXfFhFCEpmY9K7YnPgFu9e2iiUoty2/download/collection/loon?target=Loon, parser-enabled=true, enabled=true
 
 [Remote Filter]
 香港节点=NameRegex, FilterKey="^(?=.*((?i)🇭🇰|香港|(\b(HK|HKG|Hong)(\d+)?\b)))(?!.*((?i)回国|校园|游戏|🎮|(\b(GAME)\b))).*$"
