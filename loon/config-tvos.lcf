@@ -139,6 +139,8 @@
 #     迁到甲骨文 VPS，[Remote Proxy] 的 SubStore 订阅地址改为公网直拉
 #     （ss.lovc.eu.cc:8443，走 Cloudflare 橙云、仅放行国内 IP），不再经
 #     局域网/Tailscale 回家拉；fnOS 老实例留作兜底（原地址不变）
+# 36. Sub-Store 入口改走 Cloudflare Tunnel（Smith 定，2026-11-29）：订阅地址
+#     去掉 :8443 端口（ss.lovc.eu.cc 直达，CF 隧道回源）；管理页同址可用
 #
 # Loon 进阶配置 - 此配置文件自动选择网络时延最低的代理节点，无需人工干预，所有过程完全自动化。当连接到配备透明代理的路由器时，Loon 将使用“直连”策略，此时所有流量直接通过你的路由器；在其他网络环境中，Loon 将使用自身的“自动分流”模式访问这些网站，从而避免在已使用透明代理路由器时出现双重代理。
 # Date: 2025-11-08 00:21:37
@@ -171,7 +173,7 @@ bypass-tun=10.0.0.0/8, 100.64.0.0/10, 127.0.0.0/8, 169.254.0.0/16, 172.16.0.0/12
 [Proxy]
 
 [Remote Proxy]
-SubStore = https://ss.lovc.eu.cc:8443/cD7wiTGitLyoBdEguAnFWmqCpHKwhLQh4opXfFhFCEpmY9K7YnPgFu9e2iiUoty2/download/collection/loon?target=Loon, parser-enabled=true, enabled=true
+SubStore = https://ss.lovc.eu.cc/cD7wiTGitLyoBdEguAnFWmqCpHKwhLQh4opXfFhFCEpmY9K7YnPgFu9e2iiUoty2/download/collection/loon?target=Loon, parser-enabled=true, enabled=true
 
 [Remote Filter]
 香港节点=NameRegex, FilterKey="^(?=.*((?i)🇭🇰|香港|(\b(HK|HKG|Hong)(\d+)?\b)))(?!.*((?i)回国|校园|游戏|🎮|(\b(GAME)\b))).*$"
