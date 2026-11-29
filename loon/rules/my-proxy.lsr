@@ -1,10 +1,13 @@
 # 自维护规则层 · 代理（policy=兜底后备策略）
 # 维护：初雪 —— 你说要代理什么，我改这里，Loon 更新外部资源后生效
 # 格式：一行一条，如 DOMAIN-SUFFIX,example.com
-# 以下 6 条与 MSM 中指向「节点选择」的手写规则对应（2026-11-21 搬入）：
+# 以下 7 条与 MSM 中指向「节点选择」的手写规则对应（2026-11-21 搬入，
+# workers.dev 于 2026-11-29 补入：该域在国内被 SNI 阻断+DNS 污染，
+# Rex 模块源多托管于此，MSM 与 Loon 两边同步收录）：
 DOMAIN-SUFFIX,githubcopilot.com
 DOMAIN-SUFFIX,api.individual.githubcopilot.com
 DOMAIN-SUFFIX,api.enterprise.githubcopilot.com
 DOMAIN,oracle.speedo.de5.net
 DOMAIN-SUFFIX,nextemby.com
 DOMAIN-SUFFIX,stripchat.com
+DOMAIN-SUFFIX,workers.dev
