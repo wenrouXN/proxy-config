@@ -148,6 +148,10 @@
 #     局域网/Tailscale 回家拉；fnOS 老实例留作兜底（原地址不变）
 # 36. Sub-Store 入口改走 Cloudflare Tunnel（Smith 定，2026-11-29）：订阅地址
 #     去掉 :8443 端口（ss.lovc.eu.cc 直达，CF 隧道回源）；管理页同址可用
+# 37. 新增 hanime.lsr 绑美国手动场景（Smith 定，2026-11-29）：Rex 模块
+#     hanime1 作者建议其三域名走代理（美国节点）——hanime1.me 主站、
+#     hembed.com 视频源、iili.io 图片；模块进 Hub 时同步配好分流，
+#     不再事后补。在家 HOMEair 塌缩 DIRECT 交 MSM，MSM 侧同名规则对齐
 #
 # Loon 进阶配置 - 此配置文件自动选择网络时延最低的代理节点，无需人工干预，所有过程完全自动化。当连接到配备透明代理的路由器时，Loon 将使用“直连”策略，此时所有流量直接通过你的路由器；在其他网络环境中，Loon 将使用自身的“自动分流”模式访问这些网站，从而避免在已使用透明代理路由器时出现双重代理。
 # Date: 2025-11-08 00:21:37
@@ -297,6 +301,7 @@ https://raw.githubusercontent.com/wenrouXN/proxy-config/main/loon/rules/google.l
 https://raw.githubusercontent.com/wenrouXN/proxy-config/main/loon/rules/apple.lsr, policy=苹果手动场景, tag=Apple, enabled=true
 https://raw.githubusercontent.com/wenrouXN/proxy-config/main/loon/rules/home.lsr, policy=回家手动场景, tag=Home, enabled=true
 https://raw.githubusercontent.com/wenrouXN/proxy-config/main/loon/rules/warp.lsr, policy=WARP手动场景, tag=WARP, enabled=true
+https://raw.githubusercontent.com/wenrouXN/proxy-config/main/loon/rules/hanime.lsr, policy=美国手动场景, tag=Hanime1, enabled=true
 https://kelee.one/Tool/Loon/Lsr/TikTok.lsr, policy=新国手动场景, tag=TikTok, enabled=true
 https://kelee.one/Tool/Loon/Lsr/AI.lsr, policy=AI手动场景, tag=AI, enabled=true
 https://kelee.one/Tool/Loon/Lsr/SpeedtestInternational.lsr, policy=全球手动场景, tag=Speedtest Intl, enabled=true
