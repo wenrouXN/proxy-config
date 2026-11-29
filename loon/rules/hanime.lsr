@@ -1,0 +1,6 @@
+# hanime1 规则集（policy=美国手动场景）
+# 模块作者廿二日建议：以下域名走代理（美国节点）——hanime1.me 主站、
+# hembed.com 视频源、iili.io 图片
+DOMAIN-SUFFIX,hanime1.me
+DOMAIN-SUFFIX,hembed.com
+DOMAIN-SUFFIX,iili.io
