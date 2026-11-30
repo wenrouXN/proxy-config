@@ -161,6 +161,12 @@
 #     🇺🇸Oracle-优选——它们本就是美国凤凰城节点，改名后自动命中
 #     本配置与 MSM 两边「美国节点」组的 🇺🇸 过滤、进美国组同池测速；
 #     自建手动策略成员名同步更新。MSM 侧自建节点组过滤已同步改锚
+# 40. 新增 twitch.lsr 直绑自建手动策略（2026-11-30）：Rex 聚合直播
+#     模块的 Twitch 行加载失败（App 报 TLS 错误），排查确认 Twitch
+#     在本配置无任何规则覆盖、落 FINAL 兜底后备策略的机场自动组，
+#     而 gql.twitch.tv 从自建 Hy2 出口实测正常。绑自建手动策略（原
+#     策略组、非 SSID 场景，不塌缩 DIRECT），MSM 侧同步加手写规则
+#     指节点选择，两边对齐
 #
 # Loon 进阶配置 - 此配置文件自动选择网络时延最低的代理节点，无需人工干预，所有过程完全自动化。当连接到配备透明代理的路由器时，Loon 将使用“直连”策略，此时所有流量直接通过你的路由器；在其他网络环境中，Loon 将使用自身的“自动分流”模式访问这些网站，从而避免在已使用透明代理路由器时出现双重代理。
 # Date: 2025-11-08 00:21:37
@@ -311,6 +317,7 @@ https://raw.githubusercontent.com/wenrouXN/proxy-config/main/loon/rules/apple.ls
 https://raw.githubusercontent.com/wenrouXN/proxy-config/main/loon/rules/home.lsr, policy=回家手动场景, tag=Home, enabled=true
 https://raw.githubusercontent.com/wenrouXN/proxy-config/main/loon/rules/warp.lsr, policy=WARP手动场景, tag=WARP, enabled=true
 https://raw.githubusercontent.com/wenrouXN/proxy-config/main/loon/rules/hanime.lsr, policy=美国手动场景, tag=Hanime1, enabled=true
+https://raw.githubusercontent.com/wenrouXN/proxy-config/main/loon/rules/twitch.lsr, policy=自建手动策略, tag=Twitch, enabled=true
 https://kelee.one/Tool/Loon/Lsr/TikTok.lsr, policy=新国手动场景, tag=TikTok, enabled=true
 https://kelee.one/Tool/Loon/Lsr/AI.lsr, policy=AI手动场景, tag=AI, enabled=true
 https://kelee.one/Tool/Loon/Lsr/SpeedtestInternational.lsr, policy=全球手动场景, tag=Speedtest Intl, enabled=true
