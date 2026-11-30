@@ -1,0 +1,4 @@
+# Twitch 直播（聚合直播模块 loadTwitch 等）：主站/API、HLS 清单与视频边缘、静态缩略图
+DOMAIN-SUFFIX,twitch.tv
+DOMAIN-SUFFIX,ttvnw.net
+DOMAIN-SUFFIX,jtvnw.net
