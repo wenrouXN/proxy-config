@@ -14,3 +14,16 @@ DOMAIN,paste.c-net.org
 DOMAIN-SUFFIX,uguu.se
 DOMAIN,litterbox.catbox.moe
 DOMAIN,litter.catbox.moe
+# 以下 10 条 2026-12-01 加入：抖音全家桶强制直连——自建抖音模块的播放接口与
+# 视频 CDN 此前无规则覆盖、落 FINAL 走机场出口，被抖音按海外 IP 分配海外
+# CDN 节点，播放慢；国内服务本就该直连，MSM 侧同步加手写规则指全球直连
+DOMAIN-SUFFIX,iesdouyin.com
+DOMAIN-SUFFIX,douyin.com
+DOMAIN-SUFFIX,amemv.com
+DOMAIN-SUFFIX,snssdk.com
+DOMAIN-SUFFIX,zjcdn.com
+DOMAIN-SUFFIX,douyinvod.com
+DOMAIN-SUFFIX,douyinpic.com
+DOMAIN-SUFFIX,pstatp.com
+DOMAIN-SUFFIX,byteimg.com
+DOMAIN-SUFFIX,ibytedtos.com
