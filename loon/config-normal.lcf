@@ -173,6 +173,10 @@
 # 43. 移除纯 V6 自建节点（2026-12-02，Smith 定）：🇰🇷Oracle-Hy2-V6 /
 #     🇰🇷Oracle-直连-V6 从订阅删除、自建手动策略同步移除，双栈保留；
 #     oracle-arm 现 11 节点，MSM provider 96
+# 44. 自建散开进 AI 类手动策略（2026-12-02，Smith 定）：MUSE手动策略、
+#     AI手动策略补入自建手动策略成员，与家宽并列可选（谷歌手动策略嵌
+#     AI手动策略，自动带上）；MSM 侧 MUSE/谷歌智能/火狐三组过滤同日
+#     放宽为 🏠|Oracle，家宽与自建同池散开
 #
 # Loon 进阶配置 - 此配置文件自动选择网络时延最低的代理节点，无需人工干预，所有过程完全自动化。当连接到配备透明代理的路由器时，Loon 将使用“直连”策略，此时所有流量直接通过你的路由器；在其他网络环境中，Loon 将使用自身的“自动分流”模式访问这些网站，从而避免在已使用透明代理路由器时出现双重代理。
 # Date: 2025-11-08 00:21:37
@@ -230,9 +234,9 @@ WARP节点=NameRegex, FilterKey="^(?=.*((?i)WARP)).*$"
 # --------------------------------
 # 常用手动策略
 家宽手动策略=select, 全部家宽, 台湾家宽, 美国家宽, 落地手动策略, 家宽节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
-AI手动策略=select, 美国家宽, 美国自动策略, 台湾家宽, 落地手动策略, 日本自动策略, 新国自动策略, 台湾自动策略, 韩国自动策略, 香港自动策略, 家宽节点, 兜底后备策略, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
+AI手动策略=select, 美国家宽, 美国自动策略, 台湾家宽, 落地手动策略, 日本自动策略, 新国自动策略, 台湾自动策略, 韩国自动策略, 香港自动策略, 家宽节点, 自建手动策略, 兜底后备策略, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
 谷歌手动策略=select, 美国家宽, 美国自动策略, 台湾家宽, 落地手动策略, 日本自动策略, 新国自动策略, 台湾自动策略, 香港自动策略, 韩国自动策略, AI手动策略, 家宽节点, 兜底后备策略, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
-MUSE手动策略=select, 美国家宽, 台湾家宽, 全部家宽, 新国自动策略, 日本自动策略, 美国自动策略, 落地手动策略, 家宽自动策略, 家宽节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
+MUSE手动策略=select, 美国家宽, 台湾家宽, 全部家宽, 新国自动策略, 日本自动策略, 美国自动策略, 落地手动策略, 家宽自动策略, 家宽节点, 自建手动策略, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
 苹果手动策略=select, DIRECT, 美国家宽, 美国自动策略, 台湾家宽, 全部家宽, 落地手动策略, 香港自动策略, 台湾自动策略, 日本自动策略, 新国自动策略, 家宽节点, 兜底后备策略, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
 美国手动策略=select, 美国家宽, 落地手动策略, 美国节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/US.png
 落地手动策略=select, 落地出口策略, 兜底后备策略, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
