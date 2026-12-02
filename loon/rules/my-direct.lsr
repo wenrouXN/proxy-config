@@ -27,3 +27,6 @@ DOMAIN-SUFFIX,douyinpic.com
 DOMAIN-SUFFIX,pstatp.com
 DOMAIN-SUFFIX,byteimg.com
 DOMAIN-SUFFIX,ibytedtos.com
+# 以下 1 条 2026-12-02 加入：与 MSM 手写规则第 37 条对齐，opencode.ai
+# （含 OpenCode Zen / Zen Free 接口 opencode.ai/zen/v1）强制直连
+DOMAIN-SUFFIX,opencode.ai
