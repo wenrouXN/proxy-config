@@ -235,13 +235,13 @@ WARP节点=NameRegex, FilterKey="^(?=.*((?i)WARP)).*$"
 [Proxy Group]
 # --------------------------------
 # 常用手动策略
-家宽手动策略=select, 全部家宽, 台湾家宽, 美国家宽, 落地手动策略, 家宽节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
-AI手动策略=select, 美国家宽, 美国自动策略, 台湾家宽, 落地手动策略, 日本自动策略, 新国自动策略, 台湾自动策略, 韩国自动策略, 香港自动策略, 家宽节点, 自建节点, 兜底后备策略, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
-谷歌手动策略=select, 美国家宽, 美国自动策略, 台湾家宽, 落地手动策略, 日本自动策略, 新国自动策略, 台湾自动策略, 香港自动策略, 韩国自动策略, AI手动策略, 家宽节点, 兜底后备策略, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
+家宽手动策略=select, 家宽节点, 台湾家宽节点, 美国家宽节点, 日本家宽节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
+AI手动策略=select, 家宽节点, 自建节点, 美国节点, 日本节点, 新国节点, 台湾节点, 韩国节点, 香港节点, 美国省流节点, 落地节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
+谷歌手动策略=select, 家宽节点, 自建节点, 美国节点, 日本节点, 新国节点, 台湾节点, 韩国节点, 香港节点, 美国省流节点, 落地节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
 MUSE手动策略=select, 家宽节点, 自建节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
-苹果手动策略=select, DIRECT, 美国家宽, 美国自动策略, 台湾家宽, 全部家宽, 落地手动策略, 香港自动策略, 台湾自动策略, 日本自动策略, 新国自动策略, 家宽节点, 兜底后备策略, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
-美国手动策略=select, 美国家宽, 落地手动策略, 美国节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/US.png
-落地手动策略=select, 落地出口策略, 兜底后备策略, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
+苹果手动策略=select, DIRECT, 家宽节点, 自建节点, 美国节点, 日本节点, 新国节点, 台湾节点, 韩国节点, 香港节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
+美国手动策略=select, 美国家宽节点, 美国节点, 落地节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/US.png
+落地手动策略=select, 落地节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
 WARP手动策略=select, WARP节点, 兜底后备策略, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
 回家手动策略=select, DIRECT, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
 全球手动策略=select, 全球节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
@@ -249,7 +249,7 @@ WARP手动策略=select, WARP节点, 兜底后备策略, img-url=https://raw.git
 # --------------------------------
 # 地区手动策略与兜底
 香港手动策略=select, 香港节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/HK.png
-台湾手动策略=select, 台湾家宽, 台湾节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/TW.png
+台湾手动策略=select, 台湾家宽节点, 台湾节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/TW.png
 日本手动策略=select, 日本节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/JP.png
 韩国手动策略=select, 韩国节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/KR.png
 新国手动策略=select, 新国节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/SG.png
