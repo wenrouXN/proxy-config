@@ -191,6 +191,10 @@
 #     八个嵌套策略组，只留「家宽节点」「自建节点」两个 NameRegex 过滤器
 #     （Loon 里直接展开成单个节点可选）；避免选中项落在子组、父组不跟随
 #     导致「选了不走选的那条」，MUSE 选谁就按谁走。场景行不变
+# 47. 手动策略组统一散开（Smith 定，2026-12-08）：家宽/AI/谷歌/苹果/美国/
+#     台湾/落地手动策略里嵌套的 fallback/url-test/select 组，全部换成其
+#     底层 NameRegex 节点池（Beta 的落地代理链保留，是 Proxy Chain 不是组）
+#     ——所有手选组的选择项都直接落到节点，不再出现「在子组里选了父组不跟随」
 #
 # Loon 进阶配置 - 此配置文件自动选择网络时延最低的代理节点，无需人工干预，所有过程完全自动化。当连接到配备透明代理的路由器时，Loon 将使用“直连”策略，此时所有流量直接通过你的路由器；在其他网络环境中，Loon 将使用自身的“自动分流”模式访问这些网站，从而避免在已使用透明代理路由器时出现双重代理。
 # Date: 2025-11-08 00:21:37
@@ -249,13 +253,13 @@ WARP节点=NameRegex, FilterKey="^(?=.*((?i)WARP)).*$"
 [Proxy Group]
 # --------------------------------
 # 常用手动策略
-家宽手动策略=select, 全部家宽, 台湾家宽, 美国家宽, 落地手动策略, 家宽节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
-AI手动策略=select, 美国家宽, 美国自动策略, 台湾家宽, 落地手动策略, 日本自动策略, 新国自动策略, 台湾自动策略, 韩国自动策略, 香港自动策略, 家宽节点, 自建节点, 兜底后备策略, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
-谷歌手动策略=select, 美国家宽, 美国自动策略, 台湾家宽, 落地手动策略, 日本自动策略, 新国自动策略, 台湾自动策略, 香港自动策略, 韩国自动策略, AI手动策略, 家宽节点, 兜底后备策略, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
+家宽手动策略=select, 家宽节点, 台湾家宽节点, 美国家宽节点, 日本家宽节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
+AI手动策略=select, 家宽节点, 自建节点, 美国节点, 日本节点, 新国节点, 台湾节点, 韩国节点, 香港节点, 美国省流节点, 落地节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
+谷歌手动策略=select, 家宽节点, 自建节点, 美国节点, 日本节点, 新国节点, 台湾节点, 韩国节点, 香港节点, 美国省流节点, 落地节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
 MUSE手动策略=select, 家宽节点, 自建节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
-苹果手动策略=select, DIRECT, 美国家宽, 美国自动策略, 台湾家宽, 全部家宽, 落地手动策略, 香港自动策略, 台湾自动策略, 日本自动策略, 新国自动策略, 家宽节点, 兜底后备策略, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
-美国手动策略=select, 美国家宽, 落地手动策略, 美国节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/US.png
-落地手动策略=select, 落地代理链, 落地出口策略, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
+苹果手动策略=select, DIRECT, 家宽节点, 自建节点, 美国节点, 日本节点, 新国节点, 台湾节点, 韩国节点, 香港节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
+美国手动策略=select, 美国家宽节点, 美国节点, 落地节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/US.png
+落地手动策略=select, 落地代理链, 落地节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
 WARP手动策略=select, WARP代理链, WARP节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
 回家手动策略=select, Tailscale, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
 全球手动策略=select, 全球节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
@@ -263,7 +267,7 @@ WARP手动策略=select, WARP代理链, WARP节点, img-url=https://raw.githubus
 # --------------------------------
 # 地区手动策略与兜底
 香港手动策略=select, 香港节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/HK.png
-台湾手动策略=select, 台湾家宽, 台湾节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/TW.png
+台湾手动策略=select, 台湾家宽节点, 台湾节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/TW.png
 日本手动策略=select, 日本节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/JP.png
 韩国手动策略=select, 韩国节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/KR.png
 新国手动策略=select, 新国节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/SG.png
