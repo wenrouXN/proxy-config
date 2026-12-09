@@ -1,0 +1,7 @@
+# 自维护规则层 · AI 代理（policy=AI手动场景）
+# 维护：初雪 —— Smith 定走 AI 策略的域名放这里，Loon 更新外部资源后生效
+# 格式：一行一条，如 DOMAIN-SUFFIX,example.com
+# 以下 2 条 2026-12-09 加入：openrouter.ai 与 opencode.ai 改走代理（撤销
+# 2026-12-02 的直连对齐）；MSM 侧同步改指「人工智能」组
+DOMAIN-SUFFIX,openrouter.ai
+DOMAIN-SUFFIX,opencode.ai
