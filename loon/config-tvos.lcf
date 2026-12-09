@@ -205,6 +205,9 @@
 #     的直连对齐——MSM 侧两条手写规则由 DIRECT 改指「人工智能」；Loon 侧
 #     my-direct.lsr 删除 opencode.ai，新增 my-ai.lsr（openrouter.ai 与
 #     opencode.ai）绑 AI手动场景，与 MSM 口径一致。
+# 51. 兜底自建优先（Smith 定，2026-12-10）：兜底后备策略（fallback）第一位
+#     插入自建手动场景——在外优先走自建 Oracle 节点，机场自动组退为后备；
+#     在家时场景塌缩 DIRECT 交回 MSM，不破坏「在家第一层交回网关」的设计。
 #
 # Loon 进阶配置 - 此配置文件自动选择网络时延最低的代理节点，无需人工干预，所有过程完全自动化。当连接到配备透明代理的路由器时，Loon 将使用“直连”策略，此时所有流量直接通过你的路由器；在其他网络环境中，Loon 将使用自身的“自动分流”模式访问这些网站，从而避免在已使用透明代理路由器时出现双重代理。
 # Date: 2025-11-08 00:21:37
@@ -280,7 +283,7 @@ WARP手动策略=select, WARP节点, 兜底后备策略, img-url=https://raw.git
 韩国手动策略=select, 韩国节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/KR.png
 新国手动策略=select, 新国节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/SG.png
 游戏手动策略=select, 游戏节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/GAME.png
-兜底后备策略=fallback, 美国省流自动场景, 美国自动场景, 新国自动场景, 香港自动场景, 台湾自动场景, 日本自动场景, 韩国自动场景, interval=60, max-timeout=2000, img-url=https://github.com/shindgewongxj/WHATSINStash/raw/main/icon/fallback.png
+兜底后备策略=fallback, 自建手动场景, 美国省流自动场景, 美国自动场景, 新国自动场景, 香港自动场景, 台湾自动场景, 日本自动场景, 韩国自动场景, interval=60, max-timeout=2000, img-url=https://github.com/shindgewongxj/WHATSINStash/raw/main/icon/fallback.png
 # --------------------------------
 # 内部策略（被上面各组引用，平时不用手动改）
 台湾家宽=fallback, 台湾家宽节点, interval=60, max-timeout=2000, img-url=https://github.com/shindgewongxj/WHATSINStash/raw/main/icon/fallback.png
