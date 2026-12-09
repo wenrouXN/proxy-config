@@ -27,9 +27,6 @@ DOMAIN-SUFFIX,douyinpic.com
 DOMAIN-SUFFIX,pstatp.com
 DOMAIN-SUFFIX,byteimg.com
 DOMAIN-SUFFIX,ibytedtos.com
-# 以下 1 条 2026-12-02 加入：与 MSM 手写规则第 37 条对齐，opencode.ai
-# （含 OpenCode Zen / Zen Free 接口 opencode.ai/zen/v1）强制直连
-DOMAIN-SUFFIX,opencode.ai
 # 以下 2 条 2026-12-02 加入：Tailscale 官方域名强制直连——登录授权页
 # login.tailscale.com 经代理出口打不开（报无法安全连接），控制面与
 # DERP 中继同样直连；MSM 侧同步加手写规则指全球直连
