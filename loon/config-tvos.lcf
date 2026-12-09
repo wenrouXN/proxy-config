@@ -201,6 +201,10 @@
 #     苹果组原本已有全部家宽，直接去掉重复的家宽节点）；MUSE手动策略是手挑
 #     形态，保持家宽节点/自建节点两个散开池不动。代价：这些组内不能再直接
 #     手挑单个家宽节点，改由全部家宽/美国家宽/台湾家宽按健康度自动选。
+# 50. openrouter 与 opencode 改走代理（Smith 定，2026-12-09）：撤销 2026-12-02
+#     的直连对齐——MSM 侧两条手写规则由 DIRECT 改指「人工智能」；Loon 侧
+#     my-direct.lsr 删除 opencode.ai，新增 my-ai.lsr（openrouter.ai 与
+#     opencode.ai）绑 AI手动场景，与 MSM 口径一致。
 #
 # Loon 进阶配置 - 此配置文件自动选择网络时延最低的代理节点，无需人工干预，所有过程完全自动化。当连接到配备透明代理的路由器时，Loon 将使用“直连”策略，此时所有流量直接通过你的路由器；在其他网络环境中，Loon 将使用自身的“自动分流”模式访问这些网站，从而避免在已使用透明代理路由器时出现双重代理。
 # Date: 2025-11-08 00:21:37
@@ -336,6 +340,7 @@ FINAL, 兜底后备策略
 https://raw.githubusercontent.com/wenrouXN/proxy-config/main/loon/rules/my-reject.lsr, policy=REJECT, tag=My Reject, enabled=true
 https://raw.githubusercontent.com/wenrouXN/proxy-config/main/loon/rules/my-direct.lsr, policy=DIRECT, tag=My Direct, enabled=true
 https://raw.githubusercontent.com/wenrouXN/proxy-config/main/loon/rules/my-proxy.lsr, policy=兜底后备策略, tag=My Proxy, enabled=true
+https://raw.githubusercontent.com/wenrouXN/proxy-config/main/loon/rules/my-ai.lsr, policy=AI手动场景, tag=My AI, enabled=true
 https://raw.githubusercontent.com/wenrouXN/proxy-config/main/loon/rules/meta.lsr, policy=MUSE手动场景, tag=Meta, enabled=true
 https://raw.githubusercontent.com/wenrouXN/proxy-config/main/loon/rules/x.lsr, policy=家宽手动场景, tag=X, enabled=true
 https://raw.githubusercontent.com/wenrouXN/proxy-config/main/loon/rules/social.lsr, policy=家宽手动场景, tag=Social, enabled=true
