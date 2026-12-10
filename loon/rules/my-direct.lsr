@@ -32,3 +32,9 @@ DOMAIN-SUFFIX,ibytedtos.com
 # DERP 中继同样直连；MSM 侧同步加手写规则指全球直连
 DOMAIN-SUFFIX,tailscale.com
 DOMAIN-SUFFIX,tailscale.io
+# 以下 3 条 2026-12-10 加入：115 云盘 CDN 强制直连——ATV 播 strm 时 302 到
+# cdnfhnfile.115cdn.net，无规则会落 FINAL→兜底后备策略→美国省流档（~2 Mbps），
+# 4K 剧集一直转圈；直连实测 170 Mbps
+DOMAIN-SUFFIX,115.com
+DOMAIN-SUFFIX,115cdn.com
+DOMAIN-SUFFIX,115cdn.net
